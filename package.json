@@ -1,4 +1,14 @@
 {
-  "name": "benmark-express-js",
-  "packageManager": "yarn@4.12.0"
+  "name": "benchmark-express-js",
+  "packageManager": "yarn@4.12.0",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  },
+  "scripts": {
+    "start1": "node --watch index.js",
+    "start2": "node --watch index2.js",
+    "benchmark": "node benchmark.js"
+  }
 }
